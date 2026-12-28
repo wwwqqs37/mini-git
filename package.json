@@ -1,0 +1,18 @@
+{
+  "name": "mini-git",
+  "version": "0.1.0",
+  "private": true,
+  "description": "从零实现的 Git 核心子集：对象存储、暂存区、树、提交、分支与日志；对象哈希与真实 git 逐字节一致",
+  "license": "MIT",
+  "main": "src/repo.js",
+  "bin": {
+    "mini-git": "bin/minigit.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/minigit.js",
+    "test": "node --test"
+  }
+}
