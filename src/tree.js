@@ -2,7 +2,7 @@
 
 // 树对象：<mode> <name>\0<20 字节二进制 id>，逐条拼接。
 // 排序规则是 git 的关键细节：目录条目按 name + "/" 参与比较，
-// 所以 "a.txt" 排在 "a/" 之后，因为 "." (0x2E) < "/" (0x2F)。
+// 所以 "a.txt" 排在 "a/" 之前，因为 "." (0x2E) < "/" (0x2F)。
 
 const { writeObject, readObject } = require("./objects");
 
